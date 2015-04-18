@@ -1,6 +1,6 @@
-Tópico para adicionar os requisitos não funcionais. (RNF)
+Tópico para adicionar os requisitos não funcionais. (RNFxx)
 
-RNF001- O sistema deverá ser desenvolvido na linguagem JavaWeb;
-RNF002- O sistema deverá se comunicar com o MySQL;
-RNF003- O sistema deverá rodar na plataforma Windows;
-RNF004- O sistema não apresen
+[RNF01] - O sistema deverá ser desenvolvido na linguagem JavaWeb;
+[RNF02] - O sistema deverá se comunicar com o MySQL;
+[RNF03] - O sistema deverá rodar na plataforma Windows;
+[RNF04] - O sistema não apresen
