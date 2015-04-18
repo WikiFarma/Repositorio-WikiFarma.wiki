@@ -1,8 +1,19 @@
 Requisitos Funcionais(RFxx)
 
-RF001- Efetuar o cadastro de mercadorias;
-RF002- Efetuar o cadastro dos consumidores;
-RF003- Efetuar o cadastro dos funcionários;
+[RF01] - Efetuar logon
+[RF02] - Efetuar logoff
+[RF03] - Inserir Produto
+[RF04] - Remover Produto
+[RF05] - Atualizar Produto
+[RF06] - Listar Produto
+[RF07] - Inserir Cliente
+[RF08] - Remover Cliente
+[RF09] - Atualizar Cliente
+[RF10] - Listar Cliente
+[RF11] - Inserir Funcionário
+[RF12] - Remover Funcionário
+[RF13] - Atualizar Funcionário
+[RF14] - Listar Funcionário
 RF004- Controlar e gerenciar o estoque das mercadorias; 
 RF005- Realizar vendas;
 RF006- Extrair relatórios;
