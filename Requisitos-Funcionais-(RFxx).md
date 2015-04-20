@@ -14,6 +14,7 @@ Requisitos Funcionais(RFxx)
 [RF12] - Remover Funcionário
 [RF13] - Atualizar Funcionário
 [RF14] - Listar Funcionário
-[RF15] - Controlar e gerenciar o estoque das mercadorias; 
-[RF16] - Realizar vendas;
-[RF17] - Extrair relatórios;
+[RF15] - Controlar Estoque; 
+[RF16] - Gerenciar Estoque das Mercadorias;
+[RF17] - Realizar Vendas;
+[RF18] - Extrair Relatórios;
