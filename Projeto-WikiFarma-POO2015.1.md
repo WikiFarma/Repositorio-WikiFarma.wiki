@@ -1,7 +1,9 @@
 Projeto: “WikiFarma”
 
 1-	Objetivo do Projeto
-Identificar e estimar o escopo do projeto bem como os riscos; estabelecer   compromissos e criar um cronograma para facilitar a identificação das fases de desenvolvimento do projeto.
+O WikiFarma é um Software projetado para auxiliar nos procedimentos gerados por farmácias e drogarias como: venda, controle de estoque, gerenciamento de cadastro de funcionário e clientes, por meio de uma interface prática a fim de simplificar o uso do software pelos funcionários.
+Com a implantação desse Software, espera-se obter maior agilidade no atendimento dos cientes internos e externos, eficácia no atendimento dos serviços prestados pela farmácia.
+
 
 2-	Interessados (Stakeholders)
 Donos de farmácias e drogarias; clientes destes estabelecimentos. 
